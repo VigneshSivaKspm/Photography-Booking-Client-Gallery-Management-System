@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Vite & Vercel
+.vite/
+.vercel/
+
+# Testing & coverage
+coverage/
+test-results/
+playwright-report/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs & debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# TypeScript cache
+*.tsbuildinfo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor temporary settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Local private media imports, backups & exports
+private-media/
+local-backups/
+backups/
+*.backup.json
+exports/
+*.export.zip
+temp-media/
+tmp/
